@@ -66,23 +66,41 @@ Let's see how BudgetCart works.
 
 - **Presenter:** Presenter 1
 - **Duration:** 30 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate how a customer establishes a grocery budget.
+Demonstrate how customers establish their grocery budget
+before selecting products or retailers.
+
+Highlight BudgetCart's budget-first shopping experience
+and the flexibility offered to customers.
 
 ### Script
 
-TBD
+Unlike traditional grocery shopping platforms, BudgetCart
+starts with what you can afford, rather than what you
+want to buy.
+
+Let's say we have a grocery budget of $100 this week.
+We simply enter that amount, and BudgetCart uses it as
+the starting point for our shopping recommendations.
+
+We can also choose to view slightly more expensive
+options if we prefer certain brands.
 
 ### Visual Actions
 
-TBD
+- Display the budget selection screen.
+- Highlight the $100 grocery budget.
+- Highlight the optional over-budget preference.
+- Point to the "Create grocery list" button.
 
 ### Transition
 
-TBD
+Now, let's build our grocery list.
+
+---
 
 ---
 
