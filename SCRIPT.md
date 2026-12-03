@@ -397,20 +397,48 @@ That's the BudgetCart difference.
 
 - **Presenter:** Both
 - **Duration:** 20 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Reinforce BudgetCart's value proposition and deliver
-a memorable closing pitch.
+Reinforce BudgetCart's unique value proposition and
+highlight the benefits of budget-first grocery shopping.
+
+Deliver a memorable closing statement that encourages
+the audience to choose BudgetCart for their next
+grocery shopping experience.
 
 ### Script
 
-TBD
+**Presenter 1:**
+
+"With BudgetCart, you can compare nearby grocery stores,
+save time and make the most of every grocery dollar."
+
+**Presenter 2:**
+
+"Whether you value affordability, convenience or your
+favourite brands, BudgetCart puts you in control."
+
+**Presenter 1:**
+
+You set the budget.
+
+**Presenter 2:**
+
+We find the groceries.
+
+**Both:**
+
+BudgetCart - shop smarter.
 
 ### Visual Actions
 
-TBD
+- Display the final BudgetCart branding slide.
+- Highlight the three core customer benefits.
+- Maintain eye contact with the camera.
+- Deliver the closing slogan with confidence.
+- Briefly hold the final slide before ending the recording.
 
 ---
 
