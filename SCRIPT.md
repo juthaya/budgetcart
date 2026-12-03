@@ -294,24 +294,53 @@ to stay within budget?
 
 - **Presenter:** Presenter 2
 - **Duration:** 40 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate how customers can reduce grocery costs
-through alternative product selections.
+Demonstrate how BudgetCart helps customers reduce
+their grocery expenses through personalized product
+substitutions without removing items from their
+grocery list.
+
+Emphasize that customers maintain complete control
+over which substitutions they accept.
 
 ### Script
 
-TBD
+"Let's say we prefer the Premium Basket, but at
+$109.50, we're slightly over our $100 budget.
+
+Instead of removing groceries from our list,
+BudgetCart recommends more affordable alternatives.
+
+By switching our olive oil, we can save six dollars.
+Switching our Greek yogurt saves another three dollars,
+and choosing an alternative brand of eggs saves an
+additional three dollars.
+
+Customers have complete control over which
+substitutions they accept.
+
+By accepting these three recommendations, we've saved
+twelve dollars, bringing our total down to $97.50
+while keeping all ten grocery items."
 
 ### Visual Actions
 
-TBD
+- Display the smart product substitutions interface.
+- Highlight the original basket total of $109.50.
+- Highlight the olive oil substitution and $6 savings.
+- Highlight the Greek yogurt substitution and $3 savings.
+- Highlight the egg substitution and $3 savings.
+- Point to the "Accept selected swaps" button.
+- Highlight the updated basket total of $97.50.
+- Emphasize that all 10 grocery items are retained.
+- Highlight the remaining budget of $2.50.
 
 ### Transition
 
-TBD
+Now that we're within budget, we're ready to check out.
 
 ---
 
