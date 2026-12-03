@@ -191,23 +191,56 @@ _Presenter 2 takes over._
 
 - **Presenter:** Presenter 2
 - **Duration:** 55 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate the four recommended shopping options.
+Demonstrate BudgetCart's four personalized shopping
+recommendations based on the customer's grocery list,
+budget, location and brand preferences.
+
+Highlight the flexibility customers have when choosing
+between affordability, convenience and preferred brands.
 
 ### Script
 
-TBD
+"Here's where BudgetCart transforms the grocery
+shopping experience.
+
+Based on our $100 budget and grocery list, BudgetCart
+presents four personalized shopping options.
+
+The first is Maximum Savings. By shopping at No Frills
+and Walmart, we can get everything on our list for
+just $76.40.
+
+If convenience is more important, One-Stop Shopping
+allows us to purchase everything from FreshCo for $84.75.
+
+The Balanced Basket combines affordability with our
+preferred brands, while still keeping us within budget
+at $96.20.
+
+Finally, the Premium Basket offers higher-end brand
+options for $109.50, giving us the flexibility to
+spend a little more if we choose.
+
+Every option fulfils our entire grocery list.
+The decision is simply based on what matters most to us."
 
 ### Visual Actions
 
-TBD
+- Display the shopping plan comparison screen.
+- Highlight the Maximum Savings option and its total.
+- Point to No Frills and Walmart.
+- Highlight the One-Stop Shopping option.
+- Highlight the Balanced Basket option.
+- Highlight the Premium Basket and its over-budget amount.
+- Emphasize that all four options fulfil 10/10 grocery items.
 
 ### Transition
 
-TBD
+Let's take a closer look at one of these shopping plans.
 
 ---
 
