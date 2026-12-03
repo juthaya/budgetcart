@@ -248,24 +248,45 @@ Let's take a closer look at one of these shopping plans.
 
 - **Presenter:** Presenter 2
 - **Duration:** 30 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate how customers review and compare
-individual grocery baskets.
+Demonstrate how customers review individual grocery
+shopping plans, including retailer-specific product
+lists and associated costs.
+
+Highlight the customer's ability to choose between
+maximum savings and shopping convenience.
 
 ### Script
 
-TBD
+"Let's take a closer look at our Maximum Savings plan.
+
+BudgetCart shows us exactly which groceries to
+purchase from No Frills and Walmart, bringing our
+total to just $76.40.
+
+However, if we want to avoid visiting multiple stores,
+we can purchase everything from FreshCo for only
+$8.35 more.
+
+BudgetCart puts that decision in our hands."
 
 ### Visual Actions
 
-TBD
+- Display the detailed shopping plan comparison.
+- Highlight the No Frills grocery list and subtotal.
+- Highlight the Walmart grocery list and subtotal.
+- Emphasize the combined total of $76.40.
+- Highlight the remaining budget of $23.60.
+- Point to the One-Stop Shopping option.
+- Emphasize the additional cost of $8.35 for convenience.
 
 ### Transition
 
-TBD
+But what if we prefer premium brands and still want
+to stay within budget?
 
 ---
 
