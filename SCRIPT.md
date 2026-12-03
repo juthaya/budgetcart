@@ -147,24 +147,43 @@ the best shopping options available near us.
 
 - **Presenter:** Presenter 1
 - **Duration:** 30 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate how BudgetCart identifies nearby
-grocery retailers.
+Demonstrate how BudgetCart identifies nearby grocery
+retailers based on the customer's location, preferred
+travel distance and shopping method.
 
 ### Script
 
-TBD
+"With our grocery list ready, we can now tell
+BudgetCart where we want to shop.
+
+For this example, we're located in Toronto and are
+willing to travel within a 10-kilometre radius for
+grocery pickup.
+
+BudgetCart compares prices and product availability
+across nearby retailers, saving us the trouble of
+searching each store individually."
 
 ### Visual Actions
 
-TBD
+- Display the shopping preferences interface.
+- Highlight Toronto as the selected location.
+- Highlight the 10 km search radius.
+- Highlight pickup as the selected shopping method.
+- Point to the list of participating grocery retailers.
+- Point to the "Compare nearby stores" button.
 
 ### Transition
 
-TBD
+But here's where BudgetCart really stands out.
+Instead of giving us just one shopping option,
+it gives us several.
+
+_Presenter 2 takes over._
 
 ---
 
