@@ -42,7 +42,7 @@ target audience and introduce BudgetCart as the solution.
 
 ### Script
 
-Imagine having just $100 to spend on groceries this week.
+"Imagine having just $100 to spend on groceries this week.
 You know what you need, but which grocery store offers
 the best value?
 
@@ -50,7 +50,7 @@ Introducing BudgetCart, a budget-first grocery shopping
 platform designed to help students and families make
 every dollar count.
 
-You set the budget. We find the groceries.
+You set the budget. We find the groceries."
 
 ### Visual Actions
 
@@ -78,7 +78,7 @@ and the flexibility offered to customers.
 
 ### Script
 
-Unlike traditional grocery shopping platforms, BudgetCart
+"Unlike traditional grocery shopping platforms, BudgetCart
 starts with what you can afford, rather than what you
 want to buy.
 
@@ -87,7 +87,7 @@ We simply enter that amount, and BudgetCart uses it as
 the starting point for our shopping recommendations.
 
 We can also choose to view slightly more expensive
-options if we prefer certain brands.
+options if we prefer certain brands."
 
 ### Visual Actions
 
@@ -102,30 +102,44 @@ Now, let's build our grocery list.
 
 ---
 
----
-
 ## Slide 3 - Creating a Grocery List
 
 - **Presenter:** Presenter 1
 - **Duration:** 35 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate how customers create a personalized
-grocery list.
+Demonstrate how customers create a personalized grocery
+list based on their shopping needs, quantities and
+brand preferences without selecting a specific retailer.
 
 ### Script
 
-TBD
+"Now that we've established our $100 budget, we can
+create our grocery list.
+
+Instead of browsing through hundreds of products across
+different grocery stores, we simply enter what we need,
+such as chicken breast, avocados, eggs and milk, along
+with the quantities we want.
+
+We can also customize our brand preferences, whether
+we're looking for the most affordable products or
+prefer certain brands."
 
 ### Visual Actions
 
-TBD
+- Display the grocery list interface.
+- Highlight the grocery items.
+- Highlight the quantities and weights.
+- Demonstrate the brand preference options.
+- Point to the "Find my groceries" button.
 
 ### Transition
 
-TBD
+Once our list is ready, BudgetCart helps us find
+the best shopping options available near us.
 
 ---
 
