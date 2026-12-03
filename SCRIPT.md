@@ -348,24 +348,48 @@ Now that we're within budget, we're ready to check out.
 
 - **Presenter:** Presenter 2
 - **Duration:** 35 seconds
-- **Status:** Pending
+- **Status:** Draft
 
 ### Objective
 
-Demonstrate the checkout process and the customer's
-final grocery savings.
+Demonstrate BudgetCart's checkout process, including
+the final order review, transparent pricing, payment
+confirmation and digital receipt.
+
+Reinforce the customer's ability to purchase their
+entire grocery list while remaining within budget.
 
 ### Script
 
-TBD
+"Before completing our purchase, BudgetCart provides
+a detailed breakdown of our order, including grocery
+prices, applicable taxes and any additional fees.
+
+In this example, we've selected grocery pickup from
+Metro, bringing our final total to $97.50.
+
+Once we're satisfied with our order, we simply
+confirm our purchase and receive a digital receipt.
+
+We've successfully purchased all ten grocery items,
+saved twelve dollars through smart substitutions,
+and still have $2.50 remaining in our original budget."
 
 ### Visual Actions
 
-TBD
+- Display the checkout and order confirmation interface.
+- Highlight Metro as the selected grocery retailer.
+- Highlight the grocery subtotal of $97.50.
+- Highlight the estimated taxes and pickup fee.
+- Emphasize the final order total.
+- Point to the "Confirm & pay $97.50" button.
+- Highlight the successful payment confirmation.
+- Point to the digital receipt number.
+- Emphasize the remaining budget of $2.50.
 
 ### Transition
 
-TBD
+That's the BudgetCart difference.
 
 ---
 
